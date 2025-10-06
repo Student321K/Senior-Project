@@ -1,0 +1,225 @@
+{% extends "base.html" %}
+
+{% block title %}Home - AI Academic Assistant{% endblock %}
+
+{% block content %}
+<div class="container">
+    <!-- Hero Section -->
+    <div class="row justify-content-center">
+        <div class="col-lg-8 text-center">
+            <div class="hero-section py-5">
+                <h1 class="display-4 fw-bold text-primary mb-4">
+                    <i class="fas fa-graduation-cap me-3"></i>
+                    AI Academic Assistant
+                </h1>
+                <p class="lead mb-4">
+                    Transform your study materials into interactive learning experiences. 
+                    Upload PDFs, get AI-powered summaries, chat with your content, and test your knowledge with generated quizzes.
+                </p>
+                <div class="d-grid gap-2 d-md-flex justify-content-md-center">
+                    <a href="{{ url_for('upload_page') }}" class="btn btn-primary btn-lg me-md-2">
+                        <i class="fas fa-upload me-2"></i>Upload PDF
+                    </a>
+                    <a href="{{ url_for('chat_page') }}" class="btn btn-outline-primary btn-lg">
+                        <i class="fas fa-comments me-2"></i>Start Chatting
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Features Section -->
+    <div class="row g-4 py-5">
+        <div class="col-md-4">
+            <div class="card h-100 border-0 shadow-sm">
+                <div class="card-body text-center p-4">
+                    <div class="feature-icon bg-primary bg-gradient text-white rounded-circle d-inline-flex align-items-center justify-content-center mb-3" style="width: 3rem; height: 3rem;">
+                        <i class="fas fa-file-pdf"></i>
+                    </div>
+                    <h5 class="card-title">PDF Processing</h5>
+                    <p class="card-text">
+                        Upload your lecture materials, research papers, or textbooks. 
+                        Our AI extracts and processes the content automatically.
+                    </p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="col-md-4">
+            <div class="card h-100 border-0 shadow-sm">
+                <div class="card-body text-center p-4">
+                    <div class="feature-icon bg-success bg-gradient text-white rounded-circle d-inline-flex align-items-center justify-content-center mb-3" style="width: 3rem; height: 3rem;">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h5 class="card-title">AI Summaries</h5>
+                    <p class="card-text">
+                        Get instant, structured summaries of your uploaded content. 
+                        Key concepts, main points, and important details at your fingertips.
+                    </p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="col-md-4">
+            <div class="card h-100 border-0 shadow-sm">
+                <div class="card-body text-center p-4">
+                    <div class="feature-icon bg-info bg-gradient text-white rounded-circle d-inline-flex align-items-center justify-content-center mb-3" style="width: 3rem; height: 3rem;">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <h5 class="card-title">Interactive Chat</h5>
+                    <p class="card-text">
+                        Ask questions about your uploaded materials. 
+                        Get detailed explanations and clarifications from our AI assistant.
+                    </p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="col-md-4">
+            <div class="card h-100 border-0 shadow-sm">
+                <div class="card-body text-center p-4">
+                    <div class="feature-icon bg-warning bg-gradient text-white rounded-circle d-inline-flex align-items-center justify-content-center mb-3" style="width: 3rem; height: 3rem;">
+                        <i class="fas fa-question-circle"></i>
+                    </div>
+                    <h5 class="card-title">Quiz Generation</h5>
+                    <p class="card-text">
+                        Test your understanding with AI-generated multiple choice questions. 
+                        Practice and reinforce your learning.
+                    </p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="col-md-4">
+            <div class="card h-100 border-0 shadow-sm">
+                <div class="card-body text-center p-4">
+                    <div class="feature-icon bg-danger bg-gradient text-white rounded-circle d-inline-flex align-items-center justify-content-center mb-3" style="width: 3rem; height: 3rem;">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h5 class="card-title">Responsive Design</h5>
+                    <p class="card-text">
+                        Access your academic assistant on any device. 
+                        Optimized for desktop, tablet, and mobile experiences.
+                    </p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="col-md-4">
+            <div class="card h-100 border-0 shadow-sm">
+                <div class="card-body text-center p-4">
+                    <div class="feature-icon bg-secondary bg-gradient text-white rounded-circle d-inline-flex align-items-center justify-content-center mb-3" style="width: 3rem; height: 3rem;">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <h5 class="card-title">Data Storage</h5>
+                    <p class="card-text">
+                        All your uploaded materials and conversations are securely stored. 
+                        Access your learning history anytime.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- How It Works Section -->
+    <div class="row py-5">
+        <div class="col-lg-8 mx-auto">
+            <h2 class="text-center mb-5">How It Works</h2>
+            <div class="row g-4">
+                <div class="col-md-4 text-center">
+                    <div class="step-number bg-primary text-white rounded-circle d-inline-flex align-items-center justify-content-center mb-3" style="width: 3rem; height: 3rem;">
+                        <span class="fw-bold">1</span>
+                    </div>
+                    <h5>Upload PDF</h5>
+                    <p class="text-muted">Upload your lecture materials or academic papers in PDF format.</p>
+                </div>
+                <div class="col-md-4 text-center">
+                    <div class="step-number bg-primary text-white rounded-circle d-inline-flex align-items-center justify-content-center mb-3" style="width: 3rem; height: 3rem;">
+                        <span class="fw-bold">2</span>
+                    </div>
+                    <h5>AI Processing</h5>
+                    <p class="text-muted">Our AI extracts text and generates summaries automatically.</p>
+                </div>
+                <div class="col-md-4 text-center">
+                    <div class="step-number bg-primary text-white rounded-circle d-inline-flex align-items-center justify-content-center mb-3" style="width: 3rem; height: 3rem;">
+                        <span class="fw-bold">3</span>
+                    </div>
+                    <h5>Learn & Test</h5>
+                    <p class="text-muted">Chat with AI, get summaries, and test your knowledge with quizzes.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Recent Files Section -->
+    <div class="row py-5">
+        <div class="col-12">
+            <h2 class="text-center mb-4">Recent Uploads</h2>
+            <div id="recent-files" class="row g-3">
+                <!-- Files will be loaded here via JavaScript -->
+                <div class="col-12 text-center">
+                    <p class="text-muted">No files uploaded yet. <a href="{{ url_for('upload_page') }}">Upload your first PDF</a> to get started!</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block extra_js %}
+<script>
+$(document).ready(function() {
+    // Load recent files
+    loadRecentFiles();
+    
+    function loadRecentFiles() {
+        $.get('/api/files')
+            .done(function(data) {
+                if (data.files && data.files.length > 0) {
+                    displayRecentFiles(data.files.slice(0, 6)); // Show only first 6 files
+                }
+            })
+            .fail(function() {
+                console.log('Could not load recent files');
+            });
+    }
+    
+    function displayRecentFiles(files) {
+        const container = $('#recent-files');
+        container.empty();
+        
+        if (files.length === 0) {
+            container.html('<div class="col-12 text-center"><p class="text-muted">No files uploaded yet. <a href="{{ url_for("upload_page") }}">Upload your first PDF</a> to get started!</p></div>');
+            return;
+        }
+        
+        files.forEach(function(file) {
+            const fileCard = `
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h6 class="card-title">
+                                <i class="fas fa-file-pdf text-danger me-2"></i>
+                                ${file.filename}
+                            </h6>
+                            <p class="card-text small text-muted">
+                                Uploaded: ${file.upload_date}
+                            </p>
+                            <p class="card-text small">
+                                ${file.summary}
+                            </p>
+                            <div class="d-grid gap-2">
+                                <a href="{{ url_for('chat_page') }}?file_id=${file.id}" class="btn btn-sm btn-outline-primary">
+                                    <i class="fas fa-comments me-1"></i>Chat
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            `;
+            container.append(fileCard);
+        });
+    }
+});
+</script>
+{% endblock %}
